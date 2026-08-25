@@ -7,7 +7,7 @@ The system detects whether a person's eyes are **open or closed** and can be use
 When prolonged eye closure is detected, the system automatically sends an alert through **WhatsApp using Twilio** and **NTFY**.
 
 <div align="center">
-<img src="images_videos/1.jpg" width="500">
+<img src="images_videos/f1.jpg" width="500">
 </div>
 
 
