@@ -93,6 +93,11 @@ DROWSY
 
 The trained model is then used for real-time webcam inference.
 
+<div align="center">
+<img src="images_videos/readme3.png" width="600">
+</div>
+
+
 ### Training Pipeline
 
 ```text
