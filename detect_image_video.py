@@ -5,7 +5,7 @@ model = YOLO("runs/detect/train/weights/best.pt")
 
 # Run detection
 results = model.predict(
-    source="images_videos/f1.jpg",
+    source="images_videos/14.mp4",
     conf=0.40,
     save=True
 )

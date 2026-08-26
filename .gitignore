@@ -16,6 +16,14 @@ dataset/train/labels/*
 dataset/valid/labels/*
 dataset/test/labels/*
 
+dataset_eyes/train/images/*
+dataset_eyes/valid/images/*
+dataset_eyes/test/images/*
+
+dataset_eyes/train/labels/*
+dataset_eyes/valid/labels/*
+dataset_eyes/test/labels/*
+
 
 # Dataset archives
 *.zip

@@ -18,14 +18,14 @@ while True:
 
     results = model.predict(
         frame,
-        conf=0.80,
+        conf=0.40,
         verbose=False
     )
 
     annotated_frame = results[0].plot()
 
     cv2.imshow(
-        "Fall Detection",
+        "Drowsy Detection",
         annotated_frame
     )
 

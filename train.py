@@ -5,7 +5,7 @@ model = YOLO("yolov8n.pt")
 
 # Train the model
 results = model.train(
-    data="dataset/data.yaml",
+    data="dataset_eyes/data.yaml",
     epochs=100,
     imgsz=640,
     batch=16,

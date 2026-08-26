@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['closed_eyes', 'open_eyes']
+
+roboflow:
+  workspace: datasets-qrnql
+  project: open-and-closed-eyes-9iwty
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/datasets-qrnql/open-and-closed-eyes-9iwty/dataset/1
