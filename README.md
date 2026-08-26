@@ -81,11 +81,14 @@ The system can be applied to:
 
 ## 🧠 AI Model
 
-A custom YOLO model is trained to classify/detect two eye states:
+A custom YOLO model is trained to classify/detect two eye states and 2 facial states:
 
 ```text
-OPEN
-CLOSED
+OPEN_EYES
+CLOSED_EYES
+
+AWAKE
+DROWSY
 ```
 
 The trained model is then used for real-time webcam inference.
@@ -136,9 +139,22 @@ The person is considered alert.
 Eye State: CLOSED
 ```
 
-If the eyes remain closed for a predefined duration or number of consecutive frames, the system can classify the event as potential drowsiness.
 
+### 🟢 Awake
+
+```text
+Facial State: Awake
+```
+
+### 🔴 Drowsy
+
+```text
+Facial State: Drowsy
+```
+
+If the eyes remain closed for a predefined duration or number of consecutive frames, the system can classify the event as potential drowsiness.
 This consecutive-frame/duration check helps reduce false alerts caused by normal blinking.
+
 
 ---
 
